@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="ghady"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="1445-04-16 02:09:03 &#1589;"/>
+        <attribute name="created" value="Z2hhZHk7UEM7MTQ0NS0wNC0xNjsxMjozNjo1NCDYtTszMzk0"/>
+        <attribute name="edited" value="Z2hhZHk7UEM7MTQ0NS0wNC0xNjswMjowOTowMyDYtTsxOzM0OTU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nm, i" type="Integer" array="False" size=""/>
+            <declare name="pr" type="Real" array="False" size=""/>
+            <declare name="f" type="Boolean" array="False" size=""/>
+            <output expression="&quot;Enter a number.&quot;" newline="True"/>
+            <input variable="nm"/>
+            <assign variable="i" expression="2"/>
+            <assign variable="pr" expression="1"/>
+            <assign variable="f" expression="true"/>
+            <while expression="pr!=0&amp;&amp;f=true">
+                <if expression="nm=i">
+                    <then>
+                        <assign variable="i" expression="i+1"/>
+                    </then>
+                    <else>
+                        <if expression="i&gt;100">
+                            <then>
+                                <assign variable="f" expression="false"/>
+                            </then>
+                            <else>
+                                <assign variable="pr" expression="nm%i"/>
+                                <assign variable="i" expression="i+1"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </while>
+            <if expression="pr=0">
+                <then>
+                    <output expression="&quot;It's Not prime number.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;It's Prime number&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
